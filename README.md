@@ -29,7 +29,7 @@ No **torneio iterado**, os mesmos jogadores jogam várias rodadas, podendo ajust
 ┃ ┣ ...
 ┃ ┗ 🧠 jogador12.js
 ┣ 📜 torneio.js
-┗ 📜 ranking.txt (gerado automaticamente)
+┗ 📜 ranking.md (gerado automaticamente)
 
 
 Cada arquivo dentro da pasta `jogadores` representa uma **estratégia diferente**.  
@@ -39,11 +39,11 @@ O arquivo principal `torneio.js` executa todas as partidas e gera o ranking fina
 
 ## 👨‍💻 Exemplo de Jogador
 
-Um jogador deve exportar uma função que recebe o **histórico do oponente** e retorna `'C'` (cooperar) ou `'D'` (trair):
+Um jogador deve exportar uma função que recebe o **histórico do oponente** e o **próprio histórico** e retorna `'C'` (cooperar) ou `'D'` (trair):
 
 ```js
 // jogadores/jogador4.js
-module.exports = function (historicoOponente) {
+module.exports = function (historicoOponente, meuHistorico) {
   return Math.random() < 0.5 ? 'C' : 'D';
 };
 ```
@@ -82,19 +82,20 @@ O *script* irá:
 
 ## 🏆 Exemplo de Saída no Terminal
 
-```txt
+```md
 === PARTIDA: jogador1 vs jogador2 ===
 Rodada 1: C vs D | 0-5 | Total: 0-5
 ...
 FINAL DA PARTIDA: jogador1 180 x 210 jogador2
 
-=== RANKING FINAL DO TORNEIO ===
+# === RANKING FINAL DO TORNEIO ===
 
-Posição | Jogador                     | Pontos | Média/Partida
---------|----------------------------|--------|---------------
-      1 | jogador8                   |   2340 | 19.50
-      2 | jogador4                   |   2295 | 19.13
-      3 | jogador10                  |   2210 | 18.42
+| Posição | Jogador                     | Pontos | Média/Partida |
+| --------|----------------------------|--------|--------------- |
+|      🥇 | jogadoresrancoroso.jogador5 |   6872 | 298.78 |
+|      🥈 | jogadorestit_for_tat.jogador3 |   6247 | 271.61 |
+|      🥉 | jogadorespavlov.jogador7   |   6228 | 270.78 |
+|       4 | jogadoresdefensor.jogador8 |   6209 | 269.96 |
 
 ```
 

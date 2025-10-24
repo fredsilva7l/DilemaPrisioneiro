@@ -1,0 +1,16 @@
+# === RANKING FINAL DO TORNEIO ===
+
+| Posição | Jogador                     | Pontos | Média/Partida |
+| --------|----------------------------|--------|--------------- |
+|      🥇 | jogadoresrancoroso.jogador5 |   6860 | 298.26 |
+|      🥈 | jogadorestit_for_tat.jogador3 |   6224 | 270.61 |
+|      🥉 | jogadoresdefensor.jogador8 |   6213 | 270.13 |
+|       4 | jogadorespavlov.jogador7   |   6200 | 269.57 |
+|       5 | jogadoresvingativo.jogador12 |   6173 | 268.39 |
+|       6 | jogadoresequilibrado.jogador10 |   6155 | 267.61 |
+|       7 | jogadorescauteloso.jogador11 |   6054 | 263.22 |
+|       8 | jogadoresperdoador.jogador6 |   6027 | 262.04 |
+|       9 | sempre_cooperar.jogador1   |   5394 | 234.52 |
+|      10 | jogadoresaleatorio.jogador4 |   5336 | 232.00 |
+|      11 | jogadoresoportunista.jogador9 |   5318 | 231.22 |
+|      12 | sempre_trair.jogador2      |   4580 | 199.13 |
